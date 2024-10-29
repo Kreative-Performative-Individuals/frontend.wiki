@@ -1,5 +1,3 @@
-# Git Support
-
 ## Gitflow Branch Handling
 
 We have 2 primary branches:
